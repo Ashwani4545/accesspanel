@@ -109,7 +109,7 @@ If your frontend runs on a different port, update `CLIENT_ORIGIN` in
 
 ## Tech stack
 
-**Backend:** Node.js, Express, MongoDB, Mongoose, bcryptjs, jsonwebtoken,
-express-validator, express-rate-limit, cookie-parser, cors
+**Backend:** Node.js, Express, MongoDB, Mongoose, bcryptjs, jsonwebtoken, express-validator, express-rate-limit, cookie-parser, cors
+
 
 **Frontend:** HTML, CSS, vanilla JavaScript (fetch API)
